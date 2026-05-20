@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Cars_Catalog</string>
+
+    <string name="car1">Tesla Model S</string>
+    <string name="car2">Ferrari F8 Tributo</string>
+    <string name="car3">Lamborghini Aventador</string>
+    <string name="car4">Porsche 911 Turbo S</string>
+    <string name="car5">Bugatti Chiron</string>
+    <string name="car6">McLaren 720S</string>
+    <string name="car7">Audi R8</string>
+    <string name="car8">Mercedes-AMG GT</string>
+    <string name="car9">BMW M5 Competition</string>
+    <string name="car10">Ford Mustang GT</string>
+
+    <string name="car1_description">Электрический седан с запасом хода до 650 км. Разгон 0-100 км/ч за 1.99 сек. Производитель: Tesla</string>
+
+    <string name="car2_description">3.9L V8 с двойным турбонаддувом, 720 л.с. Разгон 0-100 км/ч за 2.9 сек. Производитель: Ferrari</string>
+
+    <string name="car3_description">6.5L V12, 770 л.с. Максимальная скорость 355 км/ч. Производитель: Lamborghini</string>
+
+    <string name="car4_description">3.8L оппозитный двигатель, 650 л.с. Полный привод. Разгон 0-100 за 2.7 сек. Производитель: Porsche</string>
+
+    <string name="car5_description">8.0L W16, 1500 л.с. Максимальная скорость 420 км/ч. Производитель: Bugatti</string>
+
+    <string name="car6_description">4.0L V8 с двойным турбонаддувом, 720 л.с. Двери-бабочки. Производитель: McLaren</string>
+
+    <string name="car7_description">5.2L V10, 620 л.с. Полный привод. Звук, который невозможно забыть. Производитель: Audi</string>
+
+    <string name="car8_description">4.0L V8, 639 л.с. Элегантный и мощный немецкий спорткар. Производитель: Mercedes-AMG</string>
+
+    <string name="car9_description">4.4L V8 с двойным турбонаддувом, 625 л.с. Спортивный седан. Производитель: BMW</string>
+
+    <string name="car10_description">5.0L V8, 450 л.с. Американская классика. Культовый маслкар. Производитель: Ford</string>
+</resources>
